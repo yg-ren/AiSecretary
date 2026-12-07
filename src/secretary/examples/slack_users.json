@@ -1,0 +1,29 @@
+[
+  {
+    "id": "U-FIX-CURRENT",
+    "workspace_id": "W-FIX-ORBIT",
+    "display_name": "Lin Example",
+    "email": "lin@example.com",
+    "is_bot": false
+  },
+  {
+    "id": "U-FIX-MIRA",
+    "workspace_id": "W-FIX-ORBIT",
+    "display_name": "Mira Example",
+    "email": "mira@example.com",
+    "is_bot": false
+  },
+  {
+    "id": "U-FIX-JULES",
+    "workspace_id": "W-FIX-ORBIT",
+    "display_name": "Jules Example",
+    "email": "jules@example.com",
+    "is_bot": false
+  },
+  {
+    "id": "U-FIX-BOT",
+    "workspace_id": "W-FIX-ORBIT",
+    "display_name": "Fixture Build Bot",
+    "is_bot": true
+  }
+]

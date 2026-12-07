@@ -1,0 +1,94 @@
+[
+  {
+    "id": "email-reply-001",
+    "subject": "Atlas 预算确认",
+    "sender": {
+      "name": "林桥",
+      "address": "lin.qiao@example.com"
+    },
+    "received_at": "2026-08-04T08:20:00-04:00",
+    "body_preview": "请确认虚构项目 Atlas 的预算汇总是否可以进入评审。",
+    "requires_reply": true,
+    "action_text": "回复 Atlas 预算确认邮件",
+    "action_owner": "当前用户",
+    "web_url": "https://example.invalid/mail/email-reply-001"
+  },
+  {
+    "id": "email-notification-001",
+    "subject": "Northstar 示例系统维护通知",
+    "sender": {
+      "name": "示例系统",
+      "address": "notice@example.com"
+    },
+    "received_at": "2026-08-04T07:30:00-04:00",
+    "body_preview": "虚构测试系统将在周末进行例行维护。",
+    "web_url": "https://example.invalid/mail/email-notification-001"
+  },
+  {
+    "id": "email-deadline-001",
+    "subject": "合规清单截止提醒",
+    "sender": {
+      "name": "周岚",
+      "address": "zhou.lan@example.com"
+    },
+    "received_at": "2026-08-03T16:10:00-04:00",
+    "body_preview": "请在邮件注明的时间前提交虚构项目合规清单。",
+    "action_text": "提交 Atlas 合规清单",
+    "action_owner": "当前用户",
+    "action_due_at": "2026-08-04T17:00:00-04:00",
+    "risk_note": "合规清单如未按邮件中的时间提交，Atlas 评审可能延后。",
+    "web_url": "https://example.invalid/mail/email-deadline-001"
+  },
+  {
+    "id": "email-duplicate-001",
+    "subject": "季度预算草案请求",
+    "sender": {
+      "name": "顾清",
+      "address": "gu.qing@example.com"
+    },
+    "received_at": "2026-08-03T13:00:00-04:00",
+    "body_preview": "请提交虚构部门的季度预算草案。",
+    "action_text": "提交季度预算草案",
+    "action_owner": "当前用户",
+    "action_due_at": "2026-08-05T12:00:00-04:00",
+    "web_url": "https://example.invalid/mail/email-duplicate-001"
+  },
+  {
+    "id": "email-duplicate-002",
+    "subject": "再次确认季度预算草案",
+    "sender": {
+      "name": "季遥",
+      "address": "ji.yao@example.com"
+    },
+    "received_at": "2026-08-03T14:00:00-04:00",
+    "body_preview": "再次提醒提交同一份虚构季度预算草案。",
+    "action_text": "提交  季度预算草案。",
+    "action_owner": "当前用户",
+    "action_due_at": "2026-08-05T12:00:00-04:00",
+    "web_url": "https://example.invalid/mail/email-duplicate-002"
+  },
+  {
+    "id": "email-incomplete-001",
+    "subject": "合作需求初稿",
+    "sender": {
+      "name": "韩墨",
+      "address": "han.mo@example.com"
+    },
+    "received_at": "2026-08-03T11:00:00-04:00",
+    "body_preview": "请整理虚构合作需求，邮件未指定负责人和日期。",
+    "action_text": "整理合作需求",
+    "web_url": "https://example.invalid/mail/email-incomplete-001"
+  },
+  {
+    "id": "email-waiting-001",
+    "subject": "沙盒访问清单进度",
+    "sender": {
+      "name": "方宁",
+      "address": "fang.ning@example.com"
+    },
+    "received_at": "2026-08-04T09:00:00-04:00",
+    "body_preview": "虚构供应商仍在准备沙盒访问清单。",
+    "waiting_for": "等待虚构供应商提供沙盒访问清单。",
+    "web_url": "https://example.invalid/mail/email-waiting-001"
+  }
+]

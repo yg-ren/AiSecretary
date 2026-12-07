@@ -1,0 +1,30 @@
+[
+  {
+    "id": "C-FIX-PROJECT",
+    "workspace_id": "W-FIX-ORBIT",
+    "name": "project-atlas",
+    "visibility": "public",
+    "topic": "Fictional Atlas project coordination"
+  },
+  {
+    "id": "C-FIX-OPS",
+    "workspace_id": "W-FIX-ORBIT",
+    "name": "team-ops",
+    "visibility": "public",
+    "topic": "Fictional team operations"
+  },
+  {
+    "id": "C-FIX-PRIVATE",
+    "workspace_id": "W-FIX-ORBIT",
+    "name": "leadership-lab",
+    "visibility": "private",
+    "topic": "Fictional restricted planning"
+  },
+  {
+    "id": "C-FIX-EMPTY",
+    "workspace_id": "W-FIX-ORBIT",
+    "name": "empty-lab",
+    "visibility": "public",
+    "topic": "Deliberately empty fixture channel"
+  }
+]

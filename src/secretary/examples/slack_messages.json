@@ -1,0 +1,223 @@
+[
+  {
+    "id": "M-FIX-100",
+    "channel_id": "C-FIX-PROJECT",
+    "user_id": "U-FIX-MIRA",
+    "posted_at": "2026-08-03T15:00:00-04:00",
+    "text": "Atlas 项目 thread：讨论虚构发布检查流程。",
+    "permalink": "https://slack.example.invalid/archives/C-FIX-PROJECT/p100",
+    "analysis": {}
+  },
+  {
+    "id": "M-FIX-101",
+    "channel_id": "C-FIX-PROJECT",
+    "user_id": "U-FIX-JULES",
+    "posted_at": "2026-08-03T15:08:00-04:00",
+    "text": "提议先增加一次演练，但这还不是决定。",
+    "thread_root_id": "M-FIX-100",
+    "permalink": "https://slack.example.invalid/archives/C-FIX-PROJECT/p101",
+    "analysis": {
+      "proposal_text": "在发布前增加一次虚构演练"
+    }
+  },
+  {
+    "id": "M-FIX-102",
+    "channel_id": "C-FIX-PROJECT",
+    "user_id": "U-FIX-MIRA",
+    "posted_at": "2026-08-03T15:16:00-04:00",
+    "text": "明确决定：发布检查采用两人复核。",
+    "thread_root_id": "M-FIX-100",
+    "permalink": "https://slack.example.invalid/archives/C-FIX-PROJECT/p102",
+    "analysis": {
+      "decision_text": "发布检查采用两人复核"
+    }
+  },
+  {
+    "id": "M-FIX-103",
+    "channel_id": "C-FIX-PROJECT",
+    "user_id": "U-FIX-MIRA",
+    "posted_at": "2026-08-03T15:24:00-04:00",
+    "text": "Lin 负责整理发布检查表，截止到 8 月 5 日中午。",
+    "thread_root_id": "M-FIX-100",
+    "permalink": "https://slack.example.invalid/archives/C-FIX-PROJECT/p103",
+    "analysis": {
+      "action_text": "整理 Atlas 发布检查表",
+      "action_owner_user_id": "U-FIX-CURRENT",
+      "action_due_at": "2026-08-05T12:00:00-04:00",
+      "possible_duplicate_across_sources": true
+    }
+  },
+  {
+    "id": "M-FIX-104",
+    "channel_id": "C-FIX-PROJECT",
+    "user_id": "U-FIX-JULES",
+    "posted_at": "2026-08-03T15:27:00-04:00",
+    "text": "重复确认：Lin 整理 Atlas 发布检查表，仍是 8 月 5 日中午。",
+    "thread_root_id": "M-FIX-100",
+    "permalink": "https://slack.example.invalid/archives/C-FIX-PROJECT/p104",
+    "analysis": {
+      "action_text": "整理 Atlas 发布检查表",
+      "action_owner_user_id": "U-FIX-CURRENT",
+      "action_due_at": "2026-08-05T12:00:00-04:00",
+      "possible_duplicate_across_sources": true
+    }
+  },
+  {
+    "id": "M-FIX-105",
+    "channel_id": "C-FIX-PROJECT",
+    "user_id": "U-FIX-JULES",
+    "posted_at": "2026-08-03T15:31:00-04:00",
+    "text": "还需要整理演练问题，但负责人和日期未定。",
+    "thread_root_id": "M-FIX-100",
+    "permalink": "https://slack.example.invalid/archives/C-FIX-PROJECT/p105",
+    "analysis": {
+      "action_text": "整理 Atlas 演练问题"
+    }
+  },
+  {
+    "id": "M-FIX-106",
+    "channel_id": "C-FIX-PROJECT",
+    "user_id": "U-FIX-BOT",
+    "posted_at": "2026-08-03T15:34:00-04:00",
+    "text": "Fixture build 204 completed.",
+    "thread_root_id": "M-FIX-100",
+    "bot_id": "B-FIX-BUILD",
+    "permalink": "https://slack.example.invalid/archives/C-FIX-PROJECT/p106",
+    "analysis": {}
+  },
+  {
+    "id": "M-FIX-107",
+    "channel_id": "C-FIX-PROJECT",
+    "user_id": "U-FIX-JULES",
+    "posted_at": "2026-08-03T15:38:00-04:00",
+    "text": "最新编辑：提议把演练放到周四，尚未决定。",
+    "thread_root_id": "M-FIX-100",
+    "edited": true,
+    "edited_at": "2026-08-03T15:43:00-04:00",
+    "permalink": "https://slack.example.invalid/archives/C-FIX-PROJECT/p107",
+    "analysis": {
+      "proposal_text": "把虚构演练安排在周四"
+    }
+  },
+  {
+    "id": "M-FIX-108",
+    "channel_id": "C-FIX-PROJECT",
+    "user_id": "U-FIX-MIRA",
+    "posted_at": "2026-08-03T15:45:00-04:00",
+    "text": "",
+    "thread_root_id": "M-FIX-100",
+    "deleted": true,
+    "permalink": "https://slack.example.invalid/archives/C-FIX-PROJECT/p108",
+    "analysis": {}
+  },
+  {
+    "id": "M-FIX-109",
+    "channel_id": "C-FIX-PROJECT",
+    "user_id": "U-FIX-MIRA",
+    "posted_at": "2026-08-03T15:49:00-04:00",
+    "text": "参考虚构说明：https://docs.example.invalid/atlas/checklist",
+    "thread_root_id": "M-FIX-100",
+    "permalink": "https://slack.example.invalid/archives/C-FIX-PROJECT/p109",
+    "attachments": [
+      {
+        "id": "A-FIX-001",
+        "file_name": "atlas-checklist-metadata-only.pdf",
+        "mime_type": "application/pdf",
+        "size_bytes": 4096
+      }
+    ],
+    "analysis": {}
+  },
+  {
+    "id": "M-FIX-200",
+    "channel_id": "C-FIX-OPS",
+    "user_id": "U-FIX-MIRA",
+    "posted_at": "2026-08-03T18:00:00-04:00",
+    "text": "@Lin Example，你能确认虚构轮值表吗？",
+    "mentioned_user_ids": ["U-FIX-CURRENT"],
+    "permalink": "https://slack.example.invalid/archives/C-FIX-OPS/p200",
+    "analysis": {
+      "question_text": "确认虚构轮值表",
+      "question_target_user_id": "U-FIX-CURRENT"
+    }
+  },
+  {
+    "id": "M-FIX-300",
+    "channel_id": "C-FIX-PRIVATE",
+    "user_id": "U-FIX-JULES",
+    "posted_at": "2026-08-04T09:00:00-04:00",
+    "text": "私有频道明确决定：只在虚构沙盒中演示。",
+    "permalink": "https://slack.example.invalid/archives/C-FIX-PRIVATE/p300",
+    "analysis": {
+      "decision_text": "只在虚构沙盒中演示"
+    }
+  },
+  {
+    "id": "M-FIX-400",
+    "channel_id": "C-FIX-OPS",
+    "user_id": "U-FIX-CURRENT",
+    "posted_at": "2026-08-03T17:00:00-04:00",
+    "text": "Mira，虚构值班窗口何时确认？",
+    "permalink": "https://slack.example.invalid/archives/C-FIX-OPS/p400",
+    "analysis": {
+      "question_text": "虚构值班窗口何时确认",
+      "question_target_user_id": "U-FIX-MIRA"
+    }
+  },
+  {
+    "id": "M-FIX-410",
+    "channel_id": "C-FIX-OPS",
+    "user_id": "U-FIX-CURRENT",
+    "posted_at": "2026-08-03T17:20:00-04:00",
+    "text": "正在等待 Mira 提供虚构沙盒编号。",
+    "permalink": "https://slack.example.invalid/archives/C-FIX-OPS/p410",
+    "analysis": {
+      "waiting_for_user_id": "U-FIX-MIRA"
+    }
+  },
+  {
+    "id": "M-FIX-420",
+    "channel_id": "C-FIX-OPS",
+    "user_id": "U-FIX-CURRENT",
+    "posted_at": "2026-08-03T17:35:00-04:00",
+    "text": "我会整理虚构轮值说明，时间尚未确定。",
+    "permalink": "https://slack.example.invalid/archives/C-FIX-OPS/p420",
+    "analysis": {
+      "action_text": "整理虚构轮值说明",
+      "action_owner_user_id": "U-FIX-CURRENT"
+    }
+  },
+  {
+    "id": "M-FIX-500",
+    "channel_id": "C-FIX-PROJECT",
+    "user_id": "U-FIX-JULES",
+    "posted_at": "2026-08-03T23:50:00-04:00",
+    "text": "跨日讨论：虚构演示顺序仍需确认。",
+    "permalink": "https://slack.example.invalid/archives/C-FIX-PROJECT/p500",
+    "analysis": {
+      "question_text": "虚构演示顺序如何安排"
+    }
+  },
+  {
+    "id": "M-FIX-501",
+    "channel_id": "C-FIX-PROJECT",
+    "user_id": "U-FIX-MIRA",
+    "posted_at": "2026-08-04T08:10:00-04:00",
+    "text": "回复：提议先演示读取，尚未形成决定。",
+    "thread_root_id": "M-FIX-500",
+    "permalink": "https://slack.example.invalid/archives/C-FIX-PROJECT/p501",
+    "analysis": {
+      "proposal_text": "先演示只读流程"
+    }
+  },
+  {
+    "id": "M-FIX-600",
+    "channel_id": "C-FIX-OPS",
+    "user_id": "U-FIX-BOT",
+    "posted_at": "2026-08-03T19:00:00-04:00",
+    "text": "Automated fixture health check succeeded.",
+    "bot_id": "B-FIX-HEALTH",
+    "permalink": "https://slack.example.invalid/archives/C-FIX-OPS/p600",
+    "analysis": {}
+  }
+]

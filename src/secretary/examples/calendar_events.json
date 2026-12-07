@@ -1,0 +1,55 @@
+[
+  {
+    "id": "event-today-001",
+    "subject": "Atlas 方案评审",
+    "start": "2026-08-04T10:00:00-04:00",
+    "end": "2026-08-04T11:00:00-04:00",
+    "attendees": [
+      {
+        "email": {
+          "name": "林桥",
+          "address": "lin.qiao@example.com"
+        },
+        "response_status": "accepted"
+      },
+      {
+        "email": {
+          "name": "顾清",
+          "address": "gu.qing@example.com"
+        },
+        "response_status": "tentative"
+      }
+    ],
+    "description": "评审虚构项目 Atlas 的方案与已列出的预算假设。",
+    "location": "示例会议室 A",
+    "action_text": "准备 Atlas 评审材料",
+    "action_owner": "当前用户",
+    "action_due_at": "2026-08-04T10:00:00-04:00",
+    "web_url": "https://example.invalid/calendar/event-today-001"
+  },
+  {
+    "id": "event-no-description-001",
+    "subject": "内部状态同步",
+    "start": "2026-08-04T15:00:00-04:00",
+    "end": "2026-08-04T15:30:00-04:00",
+    "attendees": [],
+    "location": "示例会议室 B",
+    "web_url": "https://example.invalid/calendar/event-no-description-001"
+  },
+  {
+    "id": "event-tomorrow-001",
+    "subject": "明日合作讨论",
+    "start": "2026-08-05T14:00:00-04:00",
+    "end": "2026-08-05T15:00:00-04:00",
+    "attendees": [
+      {
+        "email": {
+          "name": "韩墨",
+          "address": "han.mo@example.com"
+        },
+        "response_status": "none"
+      }
+    ],
+    "web_url": "https://example.invalid/calendar/event-tomorrow-001"
+  }
+]
